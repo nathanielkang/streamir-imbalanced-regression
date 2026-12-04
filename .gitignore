@@ -1,0 +1,14 @@
+# Runtime outputs
+results/
+results_*/
+logs/
+logs_*/
+*.log
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.DS_Store
+Thumbs.db

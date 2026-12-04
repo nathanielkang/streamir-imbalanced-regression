@@ -1,0 +1,26 @@
+streamir:
+  window_size: 1000
+  drift_method: adwin+ks
+  relevance_threshold: 0.5
+  resample_strategy: smogn
+  base_model: xgboost
+  n_bins: 20
+  adwin_delta: 0.002
+  ks_significance: 0.05
+
+experiment:
+  datasets:
+    - air_quality
+  batch_size: 100
+  n_seeds: 5
+  drift_types:
+    - sudden
+    - gradual
+  drift_magnitude: 1.0
+
+baselines:
+  - name: xgboost_static
+  - name: smogn_static
+  - name: smoter_static
+  - name: adwin_regression
+  - name: online_sgd
