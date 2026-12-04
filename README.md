@@ -96,7 +96,7 @@ If you use StreamIR, please cite the SAC 2027 paper:
 ```bibtex
 @inproceedings{kang2027streamir,
   title     = {When Rare Becomes Common in Streaming Imbalanced Regression},
-  author    = {Kang, Nathaniel and Hou, Yu},
+  author    = {Kang, Nathaniel and Hou, Yu and Teng, Dustin},
   booktitle = {Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)},
   series    = {SAC '27},
   year      = {2027},
