@@ -103,7 +103,8 @@ If you use StreamIR, please cite the SAC 2027 paper:
   location  = {Gwangju, Republic of Korea},
   publisher = {ACM},
   address   = {New York, NY, USA},
-  note      = {To appear}
+  doi       = {10.1145/3863959.3873212},
+  isbn      = {979-8-4007-3136-5/2027/04}
 }
 ```
 
