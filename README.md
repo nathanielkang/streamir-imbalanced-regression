@@ -10,8 +10,6 @@ StreamIR is a single-pass learner for imbalanced regression on numeric streams. 
   <a href="#reproduce-the-tables"><strong>Reproduce the tables</strong></a>
   &nbsp;·&nbsp;
   <a href="#layout"><strong>Layout</strong></a>
-  &nbsp;·&nbsp;
-  <a href="#citation"><strong>Citation</strong></a>
 </p>
 
 ## When rare becomes common
@@ -88,25 +86,6 @@ docs/figures/      figures used in this README
 - ChebyOS-W and HistOS-W are **windowed gradient-boosted ports** of the published sampling rules, not bit-for-bit incremental River learners.
 - HistOS-W oversamples by **repeating** rare-bin instances, not by interpolation.
 - Recency can be left off. When it is enabled, it is armed once; on streams of at least 10,000 rows the weights expire after one window.
-
-## Citation
-
-If you use StreamIR, please cite the SAC 2027 paper:
-
-```bibtex
-@inproceedings{kang2027streamir,
-  title     = {When Rare Becomes Common in Streaming Imbalanced Regression},
-  author    = {Kang, Nathaniel and Hou, Yu and Teng, Dustin},
-  booktitle = {Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)},
-  series    = {SAC '27},
-  year      = {2027},
-  location  = {Gwangju, Republic of Korea},
-  publisher = {ACM},
-  address   = {New York, NY, USA},
-  doi       = {10.1145/3863959.3873212},
-  isbn      = {979-8-4007-3136-5/2027/04}
-}
-```
 
 ## License
 
